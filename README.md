@@ -1,4 +1,4 @@
-# 💠 Vitrail · v1.0
+# 💠 Vitrail_유리 정원 · v1.0
 
 A romance-fantasy light SillyTavern theme inspired by ornate stained glass, violet irises and antique gold.
 
