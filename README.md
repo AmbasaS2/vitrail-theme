@@ -1,13 +1,15 @@
 # 💠 Vitrail_유리 정원 · v1.0
 
-A romance-fantasy light SillyTavern theme inspired by ornate stained glass, violet irises and antique gold.
+An iris conservatory by day and a snowy hyacinth garden by night. Each comes in Blur and Clear.
 
-보랏빛 아이리스와 앰버 골드, 섬세한 스테인드글라스를 담은 로맨스 판타지풍 라이트 테마입니다.
+아이리스가 피는 낮의 온실과 눈 내리는 히아신스 밤 정원입니다. 두 정원 모두 Blur와 Clear로 제공해요.
 
 **Download / 다운로드**
 
-- [Vitrail Blur](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Blur.json): Original soft glass background / 기존의 부드러운 유리 배경
-- [Vitrail Clear](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Clear.json): Clearer glass background / 선명한 유리 배경
+- [Light · Blur / 라이트 · 블러](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Blur.json)
+- [Light · Clear / 라이트 · 클리어](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Clear.json)
+- [Winter Night · Blur / 겨울 밤 · 블러](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Dark-Blur.json)
+- [Winter Night · Clear / 겨울 밤 · 클리어](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Dark-Clear.json)
 
 [한국어 설명서 및 미리보기](https://ambasas2.github.io/ko/vitrail-theme.html) · [English guide & preview](https://ambasas2.github.io/en/vitrail-theme.html)
 
