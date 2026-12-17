@@ -1,4 +1,4 @@
-# 💠 유리정원 · Vitrail · v1.0
+# 💠 Vitrail 유리정원 v1.0
 
 An iris conservatory by day and a snowy hyacinth garden by night. Each comes in Blur and Clear.
 
@@ -6,10 +6,10 @@ An iris conservatory by day and a snowy hyacinth garden by night. Each comes in 
 
 **Download / 다운로드**
 
-- [Iris Blur / 아이리스 블러](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Blur.json)
-- [Iris Clear / 아이리스 클리어](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Clear.json)
-- [Hyacinth Blur / 히아신스 블러](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Dark-Blur.json)
-- [Hyacinth Clear / 히아신스 클리어](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Dark-Clear.json)
+- [💠 Vitrail 유리정원 아이리스 Blur](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Blur.json) (Iris Blur)
+- [💠 Vitrail 유리정원 아이리스 Clear](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Clear.json) (Iris Clear)
+- [💠 Vitrail 유리정원 히아신스 Blur](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Dark-Blur.json) (Hyacinth Blur)
+- [💠 Vitrail 유리정원 히아신스 Clear](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Dark-Clear.json) (Hyacinth Clear)
 
 **Guide & preview / 설명서 및 미리보기**
 
