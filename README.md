@@ -11,9 +11,9 @@ An iris conservatory by day and a snowy hyacinth garden by night. Each comes in 
 - [💠 Vitrail 유리정원 히아신스 Blur](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Dark-Blur.json) (Hyacinth Blur)
 - [💠 Vitrail 유리정원 히아신스 Clear](https://raw.githubusercontent.com/AmbasaS2/vitrail-theme/main/Vitrail-Dark-Clear.json) (Hyacinth Clear)
 
-**Compatibility / 호환 버전:** SillyTavern 1.19.1 / 1.20.1. Keep Custom CSS enabled in 1.20.1; native lorebook character-filter state borders are preserved.
+**Compatibility tested on:** SillyTavern 1.19.1 / 1.20.1
 
-실리태번 1.19.1 / 1.20.1을 지원합니다. 1.20.1에서는 커스텀 CSS를 활성화해 주세요. 로어북 캐릭터 필터의 상태 테두리를 유지합니다.
+**호환성 테스트 기준:** SillyTavern 1.19.1 / 1.20.1
 
 **Guide & preview / 설명서 및 미리보기**
 
